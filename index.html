@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>0312-Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+        <h1>🎹 0312-STUDIO</h1>
+        <div class="controls">
+            <div class="bpm">
+                🎚️ <input type="number" id="bpmInput" value="120" min="40" max="200"> BPM
+            </div>
+            <button id="saveProject">💾 Kaydet</button>
+            <button id="loadProject">📂 Yükle</button>
+            <button id="exportAudio">📤 Dışa Aktar (WAV)</button>
+        </div>
+    </header>
+
+    <!-- ===== MAIN LAYOUT ===== -->
+    <div class="main">
+
+        <!-- Channel Rack (Sol) -->
+        <aside class="channel-rack" id="channelRack">
+            <h3>🔊 Channel Rack</h3>
+            <div id="channelList"></div>
+            <button id="addChannel">+ KANAL EKLE</button>
+        </aside>
+
+        <!-- Step Sequencer (Orta) -->
+        <section class="sequencer-area">
+            <h3>⚡ Step Sequencer</h3>
+            <div class="seq-grid" id="seqGrid"></div>
+        </section>
+
+        <!-- Mixer (Sağ) -->
+        <aside class="mixer" id="mixerPanel">
+            <h3>🎛️ Mixer</h3>
+            <div id="mixerList"></div>
+        </aside>
+    </div>
+
+    <!-- ===== PIANO ROLL (Alt) ===== -->
+    <div class="piano-roll" id="pianoRoll"></div>
+
+    <!-- ===== PLAYBACK BAR (En Alt) ===== -->
+    <footer class="playbar">
+        <button id="stopBtn">⏹️ DUR</button>
+        <button class="play" id="playBtn">▶️ PLAY</button>
+        <span class="time" id="timeDisplay">00:00.0</span>
+        <button id="recordBtn">🔴 KAYIT</button>
+        <button id="clearBtn">🗑️ TEMİZLE</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
